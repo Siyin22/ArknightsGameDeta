@@ -1,6 +1,6 @@
 {
   "revision": 5,
-  "resource_version": "26-11-13-06-34-18-84612175",
+  "resource_version": "26-11-27-15-08-30-14016618",
   "prefabs": {
     "skchr_absin_1": {
       "buffs": [],
@@ -6594,6 +6594,54 @@
       "buffs": [],
       "reloadBuffs": []
     },
+    "skchr_morphs_1": {
+      "buffs": [],
+      "reloadBuffs": []
+    },
+    "skchr_morphs_2": {
+      "buffs": [
+        {
+          "buffKey": "morphs_s_2[mode]",
+          "attributes": {
+            "abnormalFlags": [],
+            "abnormalImmunes": [],
+            "abnormalAntis": [],
+            "abnormalCombos": [],
+            "abnormalComboImmunes": [],
+            "attributeModifiers": [
+              {
+                "attributeType": 1,
+                "formulaItem": 1,
+                "value": 0.0,
+                "loadFromBlackboard": 1,
+                "fetchBaseValueFromSourceEntity": 0
+              },
+              {
+                "attributeType": 7,
+                "formulaItem": 0,
+                "value": 0.0,
+                "loadFromBlackboard": 1,
+                "fetchBaseValueFromSourceEntity": 0
+              }
+            ]
+          },
+          "blackboard": [
+            {
+              "key": "mode",
+              "value": 1.0,
+              "valueStr": ""
+            }
+          ],
+          "stripBlackboardParamsWithBuffKey": 0,
+          "speedTarget": "self"
+        }
+      ],
+      "reloadBuffs": []
+    },
+    "skchr_morphs_3": {
+      "buffs": [],
+      "reloadBuffs": []
+    },
     "skchr_mortis_1": {
       "buffs": [],
       "reloadBuffs": []
@@ -7999,6 +8047,14 @@
       "buffs": [],
       "reloadBuffs": []
     },
+    "skchr_renatu_1": {
+      "buffs": [],
+      "reloadBuffs": []
+    },
+    "skchr_renatu_2": {
+      "buffs": [],
+      "reloadBuffs": []
+    },
     "skchr_rfalcn_2": {
       "buffs": [
         {
@@ -8146,6 +8202,44 @@
               "valueStr": ""
             }
           ],
+          "stripBlackboardParamsWithBuffKey": 0,
+          "speedTarget": "self"
+        }
+      ],
+      "reloadBuffs": []
+    },
+    "skchr_roland_1": {
+      "buffs": [],
+      "reloadBuffs": []
+    },
+    "skchr_roland_2": {
+      "buffs": [
+        {
+          "buffKey": "roland_s2[attribute_up]",
+          "attributes": {
+            "abnormalFlags": [],
+            "abnormalImmunes": [],
+            "abnormalAntis": [],
+            "abnormalCombos": [],
+            "abnormalComboImmunes": [],
+            "attributeModifiers": [
+              {
+                "attributeType": 1,
+                "formulaItem": 1,
+                "value": 0.0,
+                "loadFromBlackboard": 1,
+                "fetchBaseValueFromSourceEntity": 0
+              },
+              {
+                "attributeType": 7,
+                "formulaItem": 0,
+                "value": 0.0,
+                "loadFromBlackboard": 1,
+                "fetchBaseValueFromSourceEntity": 0
+              }
+            ]
+          },
+          "blackboard": [],
           "stripBlackboardParamsWithBuffKey": 0,
           "speedTarget": "self"
         }
@@ -13802,5 +13896,5 @@
     }
   },
   "effectIntervals": {},
-  "reloadTimeSupported": true
+  "reloadTimeSupported": false
 }

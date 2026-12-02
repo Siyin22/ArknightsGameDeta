@@ -18,7 +18,7 @@
   },
   "levelId": null,
   "mapId": null,
-  "bgmEvent": "bat_boss_vtlionk",
+  "bgmEvent": "act3autochess_boss",
   "environmentSe": null,
   "mapData": {
     "map": [
@@ -2951,6 +2951,10 @@
             "m_value": false
           },
           "groundBoundImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "isolateImmune": {
             "m_defined": false,
             "m_value": false
           }

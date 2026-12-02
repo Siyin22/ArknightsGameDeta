@@ -219,23 +219,26 @@ table Torappu_GameDataConsts_6cd3706d {
   announceWebBusType:string (id:107);
   videoPlayerWebBusType:string (id:108);
   gachaLogBusType:string (id:109);
-  defaultMinMultipleBattleTimes:int (id:110);
-  defaultMaxMultipleBattleTimes:int (id:111);
-  multipleActionOpen:bool (id:112);
-  subProfessionDamageTypePairs:[System_Collections_Generic_Dictionary_2_System_String_Torappu_SubProfessionAttackType__b56efb39_Entry] (id:113);
-  classicProtectChar:[string] (id:114);
-  feverGameData:Torappu_GameDataConsts_FeverGameData_e1ae511a (id:115);
-  birthdaySettingDesc:string (id:116);
-  birthdaySettingConfirmDesc:string (id:117);
-  birthdaySettingLeapConfirmDesc:string (id:118);
-  leapBirthdayRewardMonth:int (id:119);
-  leapBirthdayRewardDay:int (id:120);
-  birthdaySettingShowStageId:string (id:121);
-  isBirthdayFuncEnabled:bool (id:122);
-  isSoCharEnabled:bool (id:123);
-  avgReaderModeDefaultSetting:Torappu_GameDataConsts_AVGReaderModeDefaultSetting_a3081d71 (id:124);
-  friendAddUidLimit:int (id:125);
-  friendUrlFormat:string (id:126);
+  communicationChannelBusType:string (id:110);
+  defaultMinMultipleBattleTimes:int (id:111);
+  defaultMaxMultipleBattleTimes:int (id:112);
+  multipleActionOpen:bool (id:113);
+  subProfessionDamageTypePairs:[System_Collections_Generic_Dictionary_2_System_String_Torappu_SubProfessionAttackType__b56efb39_Entry] (id:114);
+  classicProtectChar:[string] (id:115);
+  feverGameData:Torappu_GameDataConsts_FeverGameData_e1ae511a (id:116);
+  birthdaySettingDesc:string (id:117);
+  birthdaySettingConfirmDesc:string (id:118);
+  birthdaySettingLeapConfirmDesc:string (id:119);
+  leapBirthdayRewardMonth:int (id:120);
+  leapBirthdayRewardDay:int (id:121);
+  birthdaySettingShowStageId:string (id:122);
+  isBirthdayFuncEnabled:bool (id:123);
+  isSoCharEnabled:bool (id:124);
+  avgReaderModeDefaultSetting:Torappu_GameDataConsts_AVGReaderModeDefaultSetting_a3081d71 (id:125);
+  friendAddUidLimit:int (id:126);
+  friendUrlFormat:string (id:127);
+  friendNameCardShowMedalGroupCountLimit:int (id:128);
+  medalRemakeRedPointTs:long (id:129);
 }
 
 table System_Int32___3d2652dd {

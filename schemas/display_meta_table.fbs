@@ -611,6 +611,7 @@ table Torappu_NameCardV2Consts_6cd77399 {
   canUidHide:bool (id:1);
   removableModuleMaxCount:int (id:2);
   approachHideText:string (id:3);
+  moduleMedalId:string (id:4);
 }
 
 table Torappu_MailArchiveData_b8bf9dce {

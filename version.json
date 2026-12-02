@@ -1,9 +1,9 @@
 {
   "format_version": 1,
-  "official_version": "79.4.0",
-  "resource_version": "26-11-13-06-34-18-84612175",
-  "client_version": "2.7.91",
-  "data_version": "Stream://torappu-data/v079/rel79.0\nChange:128540 on 2026/11/13\nVersionControl:79.4.0",
+  "official_version": "80.0.0",
+  "resource_version": "26-11-27-15-08-30-14016618",
+  "client_version": "2.8.01",
+  "data_version": "Stream://torappu-data/v080/rel80.0\nChange:129750 on 2026/11/27\nVersionControl:80.0.0",
   "region": "CN",
   "attributes": "最高精英阶段、满级、满信赖；各潜能分别计算；不叠加模组与实战增益"
 }

@@ -204,7 +204,8 @@ enum Torappu_AbnormalCombo_b86d9225 : int {
   SLEEPING = 0,
   SHELTERING = 1,
   ISOLATE = 2,
-  E_NUM = 3,
+  NIGHTMARE = 3,
+  E_NUM = 4,
 }
 
 enum Torappu_AttributeType_52464bfb : int {
@@ -397,6 +398,7 @@ table Torappu_AttributesData_98b46752 {
   attractImmune:bool (id:26);
   teleportImmune:bool (id:27);
   groundBoundImmune:bool (id:28);
+  isolateImmune:bool (id:29);
 }
 
 table Torappu_ItemBundle_64f049cd {
@@ -503,6 +505,7 @@ table Torappu_AttributesDeltaData_350b90e8 {
   attractImmune:bool (id:26);
   teleportImmune:bool (id:27);
   groundBoundImmune:bool (id:28);
+  isolateImmune:bool (id:29);
 }
 
 table Torappu_CharacterData_SkillLevelCost_6e90b8ad {

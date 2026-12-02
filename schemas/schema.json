@@ -31744,11 +31744,19 @@
           "attrs": []
         },
         {
-          "name": "unlockDesc",
-          "source_name": "unlockDesc",
+          "name": "conditionType",
+          "source_name": "conditionType",
           "type": "System.String",
           "id": 3,
           "offset": "0x28",
+          "attrs": []
+        },
+        {
+          "name": "unlockDesc",
+          "source_name": "unlockDesc",
+          "type": "System.String",
+          "id": 4,
+          "offset": "0x30",
           "attrs": []
         }
       ],
@@ -54828,6 +54836,14 @@
           "id": 28,
           "offset": "0x32E",
           "attrs": []
+        },
+        {
+          "name": "isolateImmune",
+          "source_name": "isolateImmune",
+          "type": "System.Boolean",
+          "id": 29,
+          "offset": "0x32F",
+          "attrs": []
         }
       ],
       "managed_name": "Torappu.AttributesData",
@@ -55252,7 +55268,8 @@
         "SLEEPING": 0,
         "SHELTERING": 1,
         "ISOLATE": 2,
-        "E_NUM": 3
+        "NIGHTMARE": 3,
+        "E_NUM": 4
       }
     },
     "Torappu.AttributeModifierData/AttributeModifier[]": {
@@ -55625,6 +55642,14 @@
           "type": "System.Boolean",
           "id": 28,
           "offset": "0x32E",
+          "attrs": []
+        },
+        {
+          "name": "isolateImmune",
+          "source_name": "isolateImmune",
+          "type": "System.Boolean",
+          "id": 29,
+          "offset": "0x32F",
           "attrs": []
         }
       ],
@@ -61273,6 +61298,14 @@
           "id": 3,
           "offset": "0x20",
           "attrs": []
+        },
+        {
+          "name": "moduleMedalId",
+          "source_name": "moduleMedalId",
+          "type": "System.String",
+          "id": 4,
+          "offset": "0x28",
+          "attrs": []
         }
       ],
       "managed_name": "Torappu.NameCardV2Consts",
@@ -63816,6 +63849,14 @@
           "type": "Torappu.Undefinable`1<System.Boolean>",
           "id": 32,
           "offset": "0xD4",
+          "attrs": []
+        },
+        {
+          "name": "isolateImmune",
+          "source_name": "isolateImmune",
+          "type": "Torappu.Undefinable`1<System.Boolean>",
+          "id": 33,
+          "offset": "0xD6",
           "attrs": []
         }
       ],
@@ -66560,139 +66601,163 @@
           "attrs": []
         },
         {
+          "name": "communicationChannelBusType",
+          "source_name": "communicationChannelBusType",
+          "type": "System.String",
+          "id": 110,
+          "offset": "0x2A8",
+          "attrs": []
+        },
+        {
           "name": "defaultMinMultipleBattleTimes",
           "source_name": "defaultMinMultipleBattleTimes",
           "type": "System.Int32",
-          "id": 110,
-          "offset": "0x2A8",
+          "id": 111,
+          "offset": "0x2B0",
           "attrs": []
         },
         {
           "name": "defaultMaxMultipleBattleTimes",
           "source_name": "defaultMaxMultipleBattleTimes",
           "type": "System.Int32",
-          "id": 111,
-          "offset": "0x2AC",
+          "id": 112,
+          "offset": "0x2B4",
           "attrs": []
         },
         {
           "name": "multipleActionOpen",
           "source_name": "multipleActionOpen",
           "type": "System.Boolean",
-          "id": 112,
-          "offset": "0x2B0",
+          "id": 113,
+          "offset": "0x2B8",
           "attrs": []
         },
         {
           "name": "subProfessionDamageTypePairs",
           "source_name": "subProfessionDamageTypePairs",
           "type": "System.Collections.Generic.Dictionary`2<System.String,Torappu.SubProfessionAttackType>",
-          "id": 113,
-          "offset": "0x2B8",
+          "id": 114,
+          "offset": "0x2C0",
           "attrs": []
         },
         {
           "name": "classicProtectChar",
           "source_name": "classicProtectChar",
           "type": "System.Collections.Generic.List`1<System.String>",
-          "id": 114,
-          "offset": "0x2C0",
+          "id": 115,
+          "offset": "0x2C8",
           "attrs": []
         },
         {
           "name": "feverGameData",
           "source_name": "feverGameData",
           "type": "Torappu.GameDataConsts/FeverGameData",
-          "id": 115,
-          "offset": "0x2C8",
+          "id": 116,
+          "offset": "0x2D0",
           "attrs": []
         },
         {
           "name": "birthdaySettingDesc",
           "source_name": "birthdaySettingDesc",
           "type": "System.String",
-          "id": 116,
-          "offset": "0x2D0",
+          "id": 117,
+          "offset": "0x2D8",
           "attrs": []
         },
         {
           "name": "birthdaySettingConfirmDesc",
           "source_name": "birthdaySettingConfirmDesc",
           "type": "System.String",
-          "id": 117,
-          "offset": "0x2D8",
+          "id": 118,
+          "offset": "0x2E0",
           "attrs": []
         },
         {
           "name": "birthdaySettingLeapConfirmDesc",
           "source_name": "birthdaySettingLeapConfirmDesc",
           "type": "System.String",
-          "id": 118,
-          "offset": "0x2E0",
+          "id": 119,
+          "offset": "0x2E8",
           "attrs": []
         },
         {
           "name": "leapBirthdayRewardMonth",
           "source_name": "leapBirthdayRewardMonth",
           "type": "System.Int32",
-          "id": 119,
-          "offset": "0x2E8",
+          "id": 120,
+          "offset": "0x2F0",
           "attrs": []
         },
         {
           "name": "leapBirthdayRewardDay",
           "source_name": "leapBirthdayRewardDay",
           "type": "System.Int32",
-          "id": 120,
-          "offset": "0x2EC",
+          "id": 121,
+          "offset": "0x2F4",
           "attrs": []
         },
         {
           "name": "birthdaySettingShowStageId",
           "source_name": "birthdaySettingShowStageId",
           "type": "System.String",
-          "id": 121,
-          "offset": "0x2F0",
+          "id": 122,
+          "offset": "0x2F8",
           "attrs": []
         },
         {
           "name": "isBirthdayFuncEnabled",
           "source_name": "isBirthdayFuncEnabled",
           "type": "System.Boolean",
-          "id": 122,
-          "offset": "0x2F8",
+          "id": 123,
+          "offset": "0x300",
           "attrs": []
         },
         {
           "name": "isSoCharEnabled",
           "source_name": "isSoCharEnabled",
           "type": "System.Boolean",
-          "id": 123,
-          "offset": "0x2F9",
+          "id": 124,
+          "offset": "0x301",
           "attrs": []
         },
         {
           "name": "avgReaderModeDefaultSetting",
           "source_name": "avgReaderModeDefaultSetting",
           "type": "Torappu.GameDataConsts/AVGReaderModeDefaultSetting",
-          "id": 124,
-          "offset": "0x300",
+          "id": 125,
+          "offset": "0x308",
           "attrs": []
         },
         {
           "name": "friendAddUidLimit",
           "source_name": "friendAddUidLimit",
           "type": "System.Int32",
-          "id": 125,
-          "offset": "0x308",
+          "id": 126,
+          "offset": "0x310",
           "attrs": []
         },
         {
           "name": "friendUrlFormat",
           "source_name": "friendUrlFormat",
           "type": "System.String",
-          "id": 126,
-          "offset": "0x310",
+          "id": 127,
+          "offset": "0x318",
+          "attrs": []
+        },
+        {
+          "name": "friendNameCardShowMedalGroupCountLimit",
+          "source_name": "friendNameCardShowMedalGroupCountLimit",
+          "type": "System.Int32",
+          "id": 128,
+          "offset": "0x320",
+          "attrs": []
+        },
+        {
+          "name": "medalRemakeRedPointTs",
+          "source_name": "medalRemakeRedPointTs",
+          "type": "System.Int64",
+          "id": 129,
+          "offset": "0x328",
           "attrs": []
         }
       ],
@@ -68706,6 +68771,30 @@
           "id": 1,
           "offset": "0x18",
           "attrs": []
+        },
+        {
+          "name": "medalLinkData",
+          "source_name": "medalLinkData",
+          "type": "System.Collections.Generic.Dictionary`2<System.String,Torappu.MedalLinkData>",
+          "id": 2,
+          "offset": "0x20",
+          "attrs": []
+        },
+        {
+          "name": "medalGroupTypeData",
+          "source_name": "medalGroupTypeData",
+          "type": "System.Collections.Generic.Dictionary`2<System.Int32,Torappu.MedalGroupTypeData>",
+          "id": 3,
+          "offset": "0x28",
+          "attrs": []
+        },
+        {
+          "name": "constData",
+          "source_name": "constData",
+          "type": "Torappu.MedalConstData",
+          "id": 4,
+          "offset": "0x30",
+          "attrs": []
         }
       ],
       "managed_name": "Torappu.MedalData",
@@ -68745,107 +68834,123 @@
           "attrs": []
         },
         {
+          "name": "medalSubType",
+          "source_name": "medalSubType",
+          "type": "System.String",
+          "id": 3,
+          "offset": "0x28",
+          "attrs": []
+        },
+        {
+          "name": "linkId",
+          "source_name": "linkId",
+          "type": "System.String",
+          "id": 4,
+          "offset": "0x30",
+          "attrs": []
+        },
+        {
           "name": "slotId",
           "source_name": "slotId",
           "type": "System.Int32",
-          "id": 3,
-          "offset": "0x28",
+          "id": 5,
+          "offset": "0x38",
           "attrs": []
         },
         {
           "name": "preMedalIdList",
           "source_name": "preMedalIdList",
           "type": "System.String[]",
-          "id": 4,
-          "offset": "0x30",
+          "id": 6,
+          "offset": "0x40",
           "attrs": []
         },
         {
           "name": "rarity",
           "source_name": "rarity",
           "type": "Torappu.MedalRarity",
-          "id": 5,
-          "offset": "0x38",
+          "id": 7,
+          "offset": "0x48",
           "attrs": []
         },
         {
           "name": "template",
           "source_name": "template",
           "type": "System.String",
-          "id": 6,
-          "offset": "0x40",
+          "id": 8,
+          "offset": "0x50",
           "attrs": []
         },
         {
           "name": "unlockParam",
           "source_name": "unlockParam",
           "type": "System.Collections.Generic.List`1<System.String>",
-          "id": 7,
-          "offset": "0x48",
+          "id": 9,
+          "offset": "0x58",
           "attrs": []
         },
         {
           "name": "getMethod",
           "source_name": "getMethod",
           "type": "System.String",
-          "id": 8,
-          "offset": "0x50",
+          "id": 10,
+          "offset": "0x60",
           "attrs": []
         },
         {
           "name": "description",
           "source_name": "description",
           "type": "System.String",
-          "id": 9,
-          "offset": "0x58",
+          "id": 11,
+          "offset": "0x68",
           "attrs": []
         },
         {
           "name": "advancedMedal",
           "source_name": "advancedMedal",
           "type": "System.String",
-          "id": 10,
-          "offset": "0x60",
+          "id": 12,
+          "offset": "0x70",
           "attrs": []
         },
         {
           "name": "originMedal",
           "source_name": "originMedal",
           "type": "System.String",
-          "id": 11,
-          "offset": "0x68",
+          "id": 13,
+          "offset": "0x78",
           "attrs": []
         },
         {
           "name": "displayTime",
           "source_name": "displayTime",
           "type": "System.Int64",
-          "id": 12,
-          "offset": "0x70",
+          "id": 14,
+          "offset": "0x80",
           "attrs": []
         },
         {
           "name": "expireTimes",
           "source_name": "expireTimes",
           "type": "System.Collections.Generic.List`1<Torappu.MedalExpireTime>",
-          "id": 13,
-          "offset": "0x78",
+          "id": 15,
+          "offset": "0x88",
           "attrs": []
         },
         {
           "name": "medalRewardGroup",
           "source_name": "medalRewardGroup",
           "type": "System.Collections.Generic.List`1<Torappu.MedalRewardGroupData>",
-          "id": 14,
-          "offset": "0x80",
+          "id": 16,
+          "offset": "0x90",
           "attrs": []
         },
         {
           "name": "isHidden",
           "source_name": "isHidden",
           "type": "System.Boolean",
-          "id": 15,
-          "offset": "0x88",
+          "id": 17,
+          "offset": "0x98",
           "attrs": []
         }
       ],
@@ -68960,11 +69065,20 @@
       "fields": [
         {
           "name": "medalGroupId",
-          "source_name": "medalGroupId",
+          "source_name": "typeId",
           "type": "System.String",
           "id": 0,
           "offset": "0x10",
-          "attrs": []
+          "attrs": [
+            {
+              "name": "Newtonsoft.Json.JsonPropertyAttribute",
+              "args": [
+                "medalGroupId"
+              ],
+              "fields": {},
+              "properties": {}
+            }
+          ]
         },
         {
           "name": "sortId",
@@ -68983,15 +69097,76 @@
           "attrs": []
         },
         {
+          "name": "subTypeDatas",
+          "source_name": "subTypeDatas",
+          "type": "System.Collections.Generic.List`1<Torappu.MedalSubTypeData>",
+          "id": 3,
+          "offset": "0x28",
+          "attrs": []
+        },
+        {
           "name": "groupData",
           "source_name": "groupData",
           "type": "System.Collections.Generic.List`1<Torappu.MedalGroupData>",
-          "id": 3,
-          "offset": "0x28",
+          "id": 4,
+          "offset": "0x30",
           "attrs": []
         }
       ],
       "managed_name": "Torappu.MedalTypeData",
+      "native_status": "mapped",
+      "native_excluded": [],
+      "native_verified": true
+    },
+    "System.Collections.Generic.List`1<Torappu.MedalSubTypeData>": {
+      "kind": "vector",
+      "element": "Torappu.MedalSubTypeData"
+    },
+    "Torappu.MedalSubTypeData": {
+      "kind": "table",
+      "fields": [
+        {
+          "name": "medalSubType",
+          "source_name": "medalSubType",
+          "type": "System.String",
+          "id": 0,
+          "offset": "0x10",
+          "attrs": []
+        },
+        {
+          "name": "sortId",
+          "source_name": "sortId",
+          "type": "System.Int32",
+          "id": 1,
+          "offset": "0x18",
+          "attrs": []
+        },
+        {
+          "name": "medalSubTypeName",
+          "source_name": "medalSubTypeName",
+          "type": "System.String",
+          "id": 2,
+          "offset": "0x20",
+          "attrs": []
+        },
+        {
+          "name": "medalParentType",
+          "source_name": "medalParentType",
+          "type": "System.String",
+          "id": 3,
+          "offset": "0x28",
+          "attrs": []
+        },
+        {
+          "name": "medalIds",
+          "source_name": "medalIds",
+          "type": "System.Collections.Generic.List`1<System.String>",
+          "id": 4,
+          "offset": "0x30",
+          "attrs": []
+        }
+      ],
+      "managed_name": "Torappu.MedalSubTypeData",
       "native_status": "mapped",
       "native_excluded": [],
       "native_verified": true
@@ -69028,47 +69203,160 @@
           "attrs": []
         },
         {
+          "name": "groupType",
+          "source_name": "groupType",
+          "type": "Torappu.MedalGroupType",
+          "id": 3,
+          "offset": "0x28",
+          "attrs": []
+        },
+        {
           "name": "medalId",
           "source_name": "medalId",
           "type": "System.Collections.Generic.List`1<System.String>",
-          "id": 3,
-          "offset": "0x28",
+          "id": 4,
+          "offset": "0x30",
           "attrs": []
         },
         {
           "name": "sortId",
           "source_name": "sortId",
           "type": "System.Int32",
-          "id": 4,
-          "offset": "0x30",
+          "id": 5,
+          "offset": "0x38",
           "attrs": []
         },
         {
           "name": "groupBackColor",
           "source_name": "groupBackColor",
           "type": "System.String",
-          "id": 5,
-          "offset": "0x38",
+          "id": 6,
+          "offset": "0x40",
           "attrs": []
         },
         {
           "name": "groupGetTime",
           "source_name": "groupGetTime",
           "type": "System.Int64",
-          "id": 6,
-          "offset": "0x40",
+          "id": 7,
+          "offset": "0x48",
           "attrs": []
         },
         {
           "name": "sharedExpireTimes",
           "source_name": "sharedExpireTimes",
           "type": "System.Collections.Generic.List`1<Torappu.MedalExpireTime>",
-          "id": 7,
-          "offset": "0x48",
+          "id": 8,
+          "offset": "0x50",
+          "attrs": []
+        },
+        {
+          "name": "linkedActIds",
+          "source_name": "linkedActIds",
+          "type": "System.Collections.Generic.List`1<System.String>",
+          "id": 9,
+          "offset": "0x58",
           "attrs": []
         }
       ],
       "managed_name": "Torappu.MedalGroupData",
+      "native_status": "mapped",
+      "native_excluded": [],
+      "native_verified": true
+    },
+    "Torappu.MedalGroupType": {
+      "kind": "enum",
+      "scalar": "int",
+      "values": {
+        "NONE": 0,
+        "ALL": 1,
+        "PERIOD_GROUP": 2,
+        "EPISODES_GROUP": 3,
+        "LONG_TERM_GROUP": 4,
+        "ACTIVITY_GROUP": 5
+      }
+    },
+    "System.Collections.Generic.Dictionary`2<System.String,Torappu.MedalLinkData>": {
+      "kind": "dict",
+      "key": "System.String",
+      "value": "Torappu.MedalLinkData"
+    },
+    "Torappu.MedalLinkData": {
+      "kind": "table",
+      "fields": [
+        {
+          "name": "linkId",
+          "source_name": "linkId",
+          "type": "System.String",
+          "id": 0,
+          "offset": "0x10",
+          "attrs": []
+        },
+        {
+          "name": "medalIds",
+          "source_name": "medalIds",
+          "type": "System.Collections.Generic.List`1<System.String>",
+          "id": 1,
+          "offset": "0x18",
+          "attrs": []
+        }
+      ],
+      "managed_name": "Torappu.MedalLinkData",
+      "native_status": "mapped",
+      "native_excluded": [],
+      "native_verified": true
+    },
+    "System.Collections.Generic.Dictionary`2<System.Int32,Torappu.MedalGroupTypeData>": {
+      "kind": "dict",
+      "key": "System.Int32",
+      "value": "Torappu.MedalGroupTypeData"
+    },
+    "Torappu.MedalGroupTypeData": {
+      "kind": "table",
+      "fields": [
+        {
+          "name": "groupType",
+          "source_name": "groupType",
+          "type": "Torappu.MedalGroupType",
+          "id": 0,
+          "offset": "0x10",
+          "attrs": []
+        },
+        {
+          "name": "groupTypeName",
+          "source_name": "groupTypeName",
+          "type": "System.String",
+          "id": 1,
+          "offset": "0x18",
+          "attrs": []
+        },
+        {
+          "name": "sortId",
+          "source_name": "sortId",
+          "type": "System.Int32",
+          "id": 2,
+          "offset": "0x20",
+          "attrs": []
+        }
+      ],
+      "managed_name": "Torappu.MedalGroupTypeData",
+      "native_status": "mapped",
+      "native_excluded": [],
+      "native_verified": true
+    },
+    "Torappu.MedalConstData": {
+      "kind": "table",
+      "fields": [
+        {
+          "name": "medalRemakeCountDownTime",
+          "source_name": "medalRemakeCountDownTime",
+          "type": "System.Int32",
+          "id": 0,
+          "offset": "0x10",
+          "attrs": []
+        }
+      ],
+      "managed_name": "Torappu.MedalConstData",
       "native_status": "mapped",
       "native_excluded": [],
       "native_verified": true
@@ -115395,7 +115683,9 @@
         "ON_PROJECTILE_BORN": 107,
         "ON_PROJECTILE_HIT_TARGET": 108,
         "ON_OWNER_BORN_EXIT": 109,
-        "E_NUM": 110
+        "ON_NIGHTMARE_WAKE": 110,
+        "ON_BUFF_BEFORE_FINISH": 111,
+        "E_NUM": 112
       }
     },
     "Torappu.ActionNodeArray": {

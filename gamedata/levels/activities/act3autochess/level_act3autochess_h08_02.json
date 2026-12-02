@@ -18,7 +18,7 @@
   },
   "levelId": null,
   "mapId": null,
-  "bgmEvent": "act2mainss_boss1",
+  "bgmEvent": "act3autochess_hideBoss",
   "environmentSe": null,
   "mapData": {
     "map": [
@@ -1070,7 +1070,7 @@
     {
       "motionMode": 0,
       "startPosition": {
-        "row": 3,
+        "row": 2,
         "col": 8
       },
       "endPosition": {
@@ -1090,7 +1090,7 @@
           "type": 8,
           "time": 0,
           "position": {
-            "row": 4,
+            "row": 1,
             "col": 7
           },
           "reachOffset": {
@@ -1106,20 +1106,6 @@
           "position": {
             "row": 1,
             "col": 1
-          },
-          "reachOffset": {
-            "x": 0,
-            "y": 0
-          },
-          "randomizeReachOffset": false,
-          "reachDistance": 0
-        },
-        {
-          "type": 8,
-          "time": 0,
-          "position": {
-            "row": 2,
-            "col": 7
           },
           "reachOffset": {
             "x": 0,
@@ -4800,12 +4786,12 @@
     {
       "motionMode": 0,
       "startPosition": {
-        "row": 3,
+        "row": 2,
         "col": 8
       },
       "endPosition": {
         "row": 1,
-        "col": 0
+        "col": 16
       },
       "spawnRandomRange": {
         "x": 0,
@@ -4820,7 +4806,7 @@
           "type": 8,
           "time": 0,
           "position": {
-            "row": 2,
+            "row": 1,
             "col": 9
           },
           "reachOffset": {
@@ -4836,20 +4822,6 @@
           "position": {
             "row": 1,
             "col": 15
-          },
-          "reachOffset": {
-            "x": 0,
-            "y": 0
-          },
-          "randomizeReachOffset": false,
-          "reachDistance": 0
-        },
-        {
-          "type": 8,
-          "time": 0,
-          "position": {
-            "row": 4,
-            "col": 9
           },
           "reachOffset": {
             "x": 0,
@@ -5040,6 +5012,10 @@
           "groundBoundImmune": {
             "m_defined": false,
             "m_value": false
+          },
+          "isolateImmune": {
+            "m_defined": false,
+            "m_value": false
           }
         },
         "applyWay": {
@@ -5063,8 +5039,8 @@
           "m_value": 0
         },
         "rangeRadius": {
-          "m_defined": false,
-          "m_value": 0
+          "m_defined": true,
+          "m_value": 0.800000011920929
         },
         "numOfExtraDrops": {
           "m_defined": false,

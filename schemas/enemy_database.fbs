@@ -101,6 +101,7 @@ table Torappu_EnemyDatabase_AttributesData_777e1bf0 {
   attractImmune:Torappu_Undefinable_1_System_Boolean__874ebd92 (id:30);
   teleportImmune:Torappu_Undefinable_1_System_Boolean__874ebd92 (id:31);
   groundBoundImmune:Torappu_Undefinable_1_System_Boolean__874ebd92 (id:32);
+  isolateImmune:Torappu_Undefinable_1_System_Boolean__874ebd92 (id:33);
 }
 
 table Torappu_Undefinable_1_System_Int32__fe2390f2 {

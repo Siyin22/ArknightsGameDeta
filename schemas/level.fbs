@@ -366,6 +366,7 @@ table Torappu_AttributesData_98b46752 {
   attractImmune:bool (id:26);
   teleportImmune:bool (id:27);
   groundBoundImmune:bool (id:28);
+  isolateImmune:bool (id:29);
 }
 
 table Torappu_LevelData_EnemyData_ESkillData_5305b0d5 {
@@ -449,6 +450,7 @@ table Torappu_EnemyDatabase_AttributesData_777e1bf0 {
   attractImmune:Torappu_Undefinable_1_System_Boolean__874ebd92 (id:30);
   teleportImmune:Torappu_Undefinable_1_System_Boolean__874ebd92 (id:31);
   groundBoundImmune:Torappu_Undefinable_1_System_Boolean__874ebd92 (id:32);
+  isolateImmune:Torappu_Undefinable_1_System_Boolean__874ebd92 (id:33);
 }
 
 table Torappu_Undefinable_1_System_Int32__fe2390f2 {

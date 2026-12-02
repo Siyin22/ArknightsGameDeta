@@ -1460,7 +1460,8 @@
     "SLEEPING": 0,
     "SHELTERING": 1,
     "ISOLATE": 2,
-    "E_NUM": 3
+    "NIGHTMARE": 3,
+    "E_NUM": 4
   },
   "Torappu.AttributeType": {
     "MAX_HP": 0,
@@ -1839,6 +1840,14 @@
     "INIT": 1,
     "TEMP": 2,
     "PERM": 3
+  },
+  "Torappu.MedalGroupType": {
+    "NONE": 0,
+    "ALL": 1,
+    "PERIOD_GROUP": 2,
+    "EPISODES_GROUP": 3,
+    "LONG_TERM_GROUP": 4,
+    "ACTIVITY_GROUP": 5
   },
   "Torappu.TipData/Category": {
     "NONE": 0,
@@ -3290,7 +3299,9 @@
     "ON_PROJECTILE_BORN": 107,
     "ON_PROJECTILE_HIT_TARGET": 108,
     "ON_OWNER_BORN_EXIT": 109,
-    "E_NUM": 110
+    "ON_NIGHTMARE_WAKE": 110,
+    "ON_BUFF_BEFORE_FINISH": 111,
+    "E_NUM": 112
   },
   "Torappu.Battle.Cooperate.EndTileType": {
     "NONE": 0,

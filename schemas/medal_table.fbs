@@ -117,28 +117,42 @@ enum Torappu_ItemType_2ee74a72 : int {
   OPEN_SERVER_CREDIT = 97,
 }
 
+enum Torappu_MedalGroupType_29c8f82a : int {
+  NONE = 0,
+  ALL = 1,
+  PERIOD_GROUP = 2,
+  EPISODES_GROUP = 3,
+  LONG_TERM_GROUP = 4,
+  ACTIVITY_GROUP = 5,
+}
+
 table Torappu_MedalData_87c3532b {
   medalList:[Torappu_MedalPerData_e1c0ead5] (id:0);
   medalTypeData:[System_Collections_Generic_Dictionary_2_System_String_Torappu_MedalTypeData__e49be7f1_Entry] (id:1);
+  medalLinkData:[System_Collections_Generic_Dictionary_2_System_String_Torappu_MedalLinkData__9c694f9e_Entry] (id:2);
+  medalGroupTypeData:[System_Collections_Generic_Dictionary_2_System_Int32_Torappu_MedalGroupTypeData__6775ad32_Entry] (id:3);
+  constData:Torappu_MedalConstData_3eeaf133 (id:4);
 }
 
 table Torappu_MedalPerData_e1c0ead5 {
   medalId:string (id:0);
   medalName:string (id:1);
   medalType:string (id:2);
-  slotId:int (id:3);
-  preMedalIdList:[string] (id:4);
-  rarity:Torappu_MedalRarity_3cd05983 (id:5);
-  template:string (id:6);
-  unlockParam:[string] (id:7);
-  getMethod:string (id:8);
-  description:string (id:9);
-  advancedMedal:string (id:10);
-  originMedal:string (id:11);
-  displayTime:long (id:12);
-  expireTimes:[Torappu_MedalExpireTime_349c2906] (id:13);
-  medalRewardGroup:[Torappu_MedalRewardGroupData_44494310] (id:14);
-  isHidden:bool (id:15);
+  medalSubType:string (id:3);
+  linkId:string (id:4);
+  slotId:int (id:5);
+  preMedalIdList:[string] (id:6);
+  rarity:Torappu_MedalRarity_3cd05983 (id:7);
+  template:string (id:8);
+  unlockParam:[string] (id:9);
+  getMethod:string (id:10);
+  description:string (id:11);
+  advancedMedal:string (id:12);
+  originMedal:string (id:13);
+  displayTime:long (id:14);
+  expireTimes:[Torappu_MedalExpireTime_349c2906] (id:15);
+  medalRewardGroup:[Torappu_MedalRewardGroupData_44494310] (id:16);
+  isHidden:bool (id:17);
 }
 
 table Torappu_MedalExpireTime_349c2906 {
@@ -168,18 +182,54 @@ table Torappu_MedalTypeData_801e3947 {
   medalGroupId:string (id:0);
   sortId:int (id:1);
   medalName:string (id:2);
-  groupData:[Torappu_MedalGroupData_40a9c768] (id:3);
+  subTypeDatas:[Torappu_MedalSubTypeData_664f4bbc] (id:3);
+  groupData:[Torappu_MedalGroupData_40a9c768] (id:4);
+}
+
+table Torappu_MedalSubTypeData_664f4bbc {
+  medalSubType:string (id:0);
+  sortId:int (id:1);
+  medalSubTypeName:string (id:2);
+  medalParentType:string (id:3);
+  medalIds:[string] (id:4);
 }
 
 table Torappu_MedalGroupData_40a9c768 {
   groupId:string (id:0);
   groupName:string (id:1);
   groupDesc:string (id:2);
-  medalId:[string] (id:3);
-  sortId:int (id:4);
-  groupBackColor:string (id:5);
-  groupGetTime:long (id:6);
-  sharedExpireTimes:[Torappu_MedalExpireTime_349c2906] (id:7);
+  groupType:Torappu_MedalGroupType_29c8f82a (id:3);
+  medalId:[string] (id:4);
+  sortId:int (id:5);
+  groupBackColor:string (id:6);
+  groupGetTime:long (id:7);
+  sharedExpireTimes:[Torappu_MedalExpireTime_349c2906] (id:8);
+  linkedActIds:[string] (id:9);
+}
+
+table System_Collections_Generic_Dictionary_2_System_String_Torappu_MedalLinkData__9c694f9e_Entry {
+  key:string (id:0);
+  value:Torappu_MedalLinkData_80d1cabf (id:1);
+}
+
+table Torappu_MedalLinkData_80d1cabf {
+  linkId:string (id:0);
+  medalIds:[string] (id:1);
+}
+
+table System_Collections_Generic_Dictionary_2_System_Int32_Torappu_MedalGroupTypeData__6775ad32_Entry {
+  key:int (id:0);
+  value:Torappu_MedalGroupTypeData_68ed172d (id:1);
+}
+
+table Torappu_MedalGroupTypeData_68ed172d {
+  groupType:Torappu_MedalGroupType_29c8f82a (id:0);
+  groupTypeName:string (id:1);
+  sortId:int (id:2);
+}
+
+table Torappu_MedalConstData_3eeaf133 {
+  medalRemakeCountDownTime:int (id:0);
 }
 
 root_type Torappu_MedalData_87c3532b;

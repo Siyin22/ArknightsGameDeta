@@ -121,7 +121,9 @@ enum Torappu_Battle_Buff_Event_fc2c186e : int {
   ON_PROJECTILE_BORN = 107,
   ON_PROJECTILE_HIT_TARGET = 108,
   ON_OWNER_BORN_EXIT = 109,
-  E_NUM = 110,
+  ON_NIGHTMARE_WAKE = 110,
+  ON_BUFF_BEFORE_FINISH = 111,
+  E_NUM = 112,
 }
 
 table System_Collections_Generic_Dictionary_2_System_String_Torappu_BuffTemplateDBData__8a0f4a0e_Entry {
