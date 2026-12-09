@@ -1,4 +1,188 @@
 {
+  "act47sre": {
+    "replicateList": [
+      {
+        "item": {
+          "id": "furni_cloudRestaurant_shelf_01",
+          "count": 1,
+          "type": 15
+        },
+        "replicateTokenItem": {
+          "id": "REP_COIN",
+          "count": 170,
+          "type": 37
+        }
+      },
+      {
+        "item": {
+          "id": "furni_cloudRestaurant_curtain_01",
+          "count": 1,
+          "type": 15
+        },
+        "replicateTokenItem": {
+          "id": "REP_COIN",
+          "count": 130,
+          "type": 37
+        }
+      },
+      {
+        "item": {
+          "id": "furni_cloudRestaurant_plant_02",
+          "count": 1,
+          "type": 15
+        },
+        "replicateTokenItem": {
+          "id": "REP_COIN",
+          "count": 130,
+          "type": 37
+        }
+      },
+      {
+        "item": {
+          "id": "furni_cloudRestaurant_ceilingLight_01",
+          "count": 1,
+          "type": 15
+        },
+        "replicateTokenItem": {
+          "id": "REP_COIN",
+          "count": 120,
+          "type": 37
+        }
+      },
+      {
+        "item": {
+          "id": "furni_cloudRestaurant_table_02",
+          "count": 1,
+          "type": 15
+        },
+        "replicateTokenItem": {
+          "id": "REP_COIN",
+          "count": 275,
+          "type": 37
+        }
+      },
+      {
+        "item": {
+          "id": "furni_cloudRestaurant_shelf_02",
+          "count": 1,
+          "type": 15
+        },
+        "replicateTokenItem": {
+          "id": "REP_COIN",
+          "count": 65,
+          "type": 37
+        }
+      },
+      {
+        "item": {
+          "id": "furni_cloudRestaurant_carpet_01",
+          "count": 1,
+          "type": 15
+        },
+        "replicateTokenItem": {
+          "id": "REP_COIN",
+          "count": 105,
+          "type": 37
+        }
+      },
+      {
+        "item": {
+          "id": "furni_cloudRestaurant_clock_01",
+          "count": 1,
+          "type": 15
+        },
+        "replicateTokenItem": {
+          "id": "REP_COIN",
+          "count": 50,
+          "type": 37
+        }
+      },
+      {
+        "item": {
+          "id": "furni_cloudRestaurant_bar_01",
+          "count": 1,
+          "type": 15
+        },
+        "replicateTokenItem": {
+          "id": "REP_COIN",
+          "count": 120,
+          "type": 37
+        }
+      },
+      {
+        "item": {
+          "id": "furni_cloudRestaurant_shelf_03",
+          "count": 1,
+          "type": 15
+        },
+        "replicateTokenItem": {
+          "id": "REP_COIN",
+          "count": 85,
+          "type": 37
+        }
+      },
+      {
+        "item": {
+          "id": "furni_cloudRestaurant_diners_01",
+          "count": 1,
+          "type": 15
+        },
+        "replicateTokenItem": {
+          "id": "REP_COIN",
+          "count": 105,
+          "type": 37
+        }
+      },
+      {
+        "item": {
+          "id": "furni_cloudRestaurant_stool_01",
+          "count": 2,
+          "type": 15
+        },
+        "replicateTokenItem": {
+          "id": "REP_COIN",
+          "count": 50,
+          "type": 37
+        }
+      },
+      {
+        "item": {
+          "id": "furni_cloudRestaurant_wallpaper_01",
+          "count": 1,
+          "type": 15
+        },
+        "replicateTokenItem": {
+          "id": "REP_COIN",
+          "count": 140,
+          "type": 37
+        }
+      },
+      {
+        "item": {
+          "id": "furni_cloudRestaurant_floor_01",
+          "count": 1,
+          "type": 15
+        },
+        "replicateTokenItem": {
+          "id": "REP_COIN",
+          "count": 140,
+          "type": 37
+        }
+      },
+      {
+        "item": {
+          "id": "furni_terracommericials_Braintet_01",
+          "count": 1,
+          "type": 15
+        },
+        "replicateTokenItem": {
+          "id": "REP_COIN",
+          "count": 150,
+          "type": 37
+        }
+      }
+    ]
+  },
   "act46sre": {
     "replicateList": [
       {

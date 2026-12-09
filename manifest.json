@@ -1,8 +1,8 @@
 {
   "contract_version": 2,
   "publication": "complete",
-  "official_version": "80.0.0",
-  "resource_version": "26-11-27-15-08-30-14016618",
+  "official_version": "80.2.0",
+  "resource_version": "26-12-04-09-50-50-85827892",
   "client_version": "2.8.01",
   "files": [
     {
@@ -186,6 +186,11 @@
       "sha256": "52808945bf5026bcebf91cbb56cf073997a684439c67d16790373fab41d68402"
     },
     {
+      "path": "gamedata/[uc]lua/battle/act56sidedeployhotfixer.lua",
+      "bytes": 281,
+      "sha256": "869041ddb14f37414ad585257af8e35f90a133bb1cc67883dae9d379545f7b39"
+    },
+    {
       "path": "gamedata/[uc]lua/battle/actions/testaction.lua",
       "bytes": 178,
       "sha256": "ea058f012535e17df6cb04f8d71faa5aae84428426ed133dac0a4c6ed02abc2e"
@@ -194,6 +199,11 @@
       "path": "gamedata/[uc]lua/battle/battlemodule.lua",
       "bytes": 94,
       "sha256": "d0b078b14b74148be33d15636af6b210c462016a924d7b3804753151f9943c91"
+    },
+    {
+      "path": "gamedata/[uc]lua/battle/mapgraphicthemehotfixer.lua",
+      "bytes": 949,
+      "sha256": "934bb2f1cafc28a05e85fecc3b965956cd224389bf6708b88cac43ef681a4cfc"
     },
     {
       "path": "gamedata/[uc]lua/entry.lua",
@@ -1947,13 +1957,18 @@
     },
     {
       "path": "gamedata/[uc]lua/hotfixes/definedfix.lua",
-      "bytes": 106,
-      "sha256": "225aa82df8a4f538e5428aad6c6282a5c08aadd08d264f81db466c162f0f547f"
+      "bytes": 220,
+      "sha256": "66fcb9fdb0fe5ed30422eee2ca59b374f3b49654739a27b2513ce3e95770eb48"
     },
     {
       "path": "gamedata/[uc]lua/hotfixes/homecharrotationhotfixer.lua",
       "bytes": 1449,
       "sha256": "546ba5b26f75c0206758b97354817aa20e0440998b85cf58ba253f2091e96af3"
+    },
+    {
+      "path": "gamedata/[uc]lua/hotfixes/scrollvieweasepagerhotfixer.lua",
+      "bytes": 637,
+      "sha256": "c1c9cd7a69ee107f7603bd654ea0a3a4a06765b5508c93b8c7da94a630648f3e"
     },
     {
       "path": "gamedata/[uc]lua/hotfixes/teststubhotfixer.lua",
@@ -6159,6 +6174,11 @@
       "path": "gamedata/bakemuzzledata/character/char_4212_nasti_defaultskin.json",
       "bytes": 46335,
       "sha256": "1dc900885edb34531eca9f753a537288b53d3aad63687f5a7fecb4e7ca54cdd7"
+    },
+    {
+      "path": "gamedata/bakemuzzledata/character/char_4213_skybx_char_4213_skybx_epoque#62.json",
+      "bytes": 62181,
+      "sha256": "33c429c4f4de307c15b88498794410eed9407f329e626efd3ce5fb0b773f5f48"
     },
     {
       "path": "gamedata/bakemuzzledata/character/char_4213_skybx_defaultskin.json",
@@ -21022,8 +21042,8 @@
     },
     {
       "path": "gamedata/excel/activity_table699e8e.json",
-      "bytes": 18126209,
-      "sha256": "f029711f75a049f266200e4a9842245000d0dc8e07ef42ec0d69e027b443f48e"
+      "bytes": 18149047,
+      "sha256": "f4fb274449e45f4d5d4231f075eec08f9fc1e9a904a4da9802fc5d1d76d257b1"
     },
     {
       "path": "gamedata/excel/ark_odc_table.json",
@@ -21037,8 +21057,8 @@
     },
     {
       "path": "gamedata/excel/audio_dataf6aac9.json",
-      "bytes": 8506880,
-      "sha256": "4cc92d829b2dfba44cf23c02011968e90c75ea3788da633d230ce092a21d872b"
+      "bytes": 8506955,
+      "sha256": "1bc5c09e3fe03c87d2c2696e48e6acbbe98e095f954be95c46be7299479f46e0"
     },
     {
       "path": "gamedata/excel/battle_equip_table91e6b6.json",
@@ -21097,8 +21117,8 @@
     },
     {
       "path": "gamedata/excel/climb_tower_table0b61c0.json",
-      "bytes": 659005,
-      "sha256": "606947e7e7c97c3f5f9edc7bdc33a88f1295de05d0ce1e2074832234c78574cd"
+      "bytes": 667136,
+      "sha256": "350100538e5a25daf6ea583ba98cc8ead50c8b308a1cdf09e5d7bdbfbe761cb5"
     },
     {
       "path": "gamedata/excel/clue_data2a02a3.json",
@@ -21118,12 +21138,12 @@
     {
       "path": "gamedata/excel/data_version.txt",
       "bytes": 85,
-      "sha256": "53ea696de42ae76f161d4575016d047d491bbc4637e90a8c4b8627e57962cf1b"
+      "sha256": "c00663da085af0e43af7312ae74a6a2cb60cf4e81e5b91f25cfa48c8bba0711d"
     },
     {
       "path": "gamedata/excel/display_meta_table300a64.json",
-      "bytes": 486187,
-      "sha256": "25f512fa9e750704f379a81c665a26327b4f206e80e3766155a17426a43d1458"
+      "bytes": 486913,
+      "sha256": "c430606fcaf3eef4f5a9a5f4dcf0a076d9e151d42d3db62150ec36c30daf1809"
     },
     {
       "path": "gamedata/excel/enemy_handbook_table493349.json",
@@ -21137,13 +21157,13 @@
     },
     {
       "path": "gamedata/excel/gacha_table286841.json",
-      "bytes": 470246,
-      "sha256": "fc7260a1f402ea4578322080483be4b666a285fe56236191328211ee1a7947ce"
+      "bytes": 472654,
+      "sha256": "7e564053d34c43a15d0d0eb003f6c3e1508dbf3af3202805218da093580ce602"
     },
     {
       "path": "gamedata/excel/gamedata_const21d7b8.json",
       "bytes": 58337,
-      "sha256": "25606a313d8047d0781b8f130ac941f52f3250ec25456590608aea23db3cfce3"
+      "sha256": "984b8cb54de7a7c151f4cbd5dac9df9efcb8fc131d87236637b0b136326f72b1"
     },
     {
       "path": "gamedata/excel/handbook_info_table1ff5ad.json",
@@ -21172,8 +21192,8 @@
     },
     {
       "path": "gamedata/excel/item_table1c04fa.json",
-      "bytes": 1816638,
-      "sha256": "e03b973f4d5e558aaaa292083acae6123cb123d691bde93d0778c135a371b855"
+      "bytes": 1820857,
+      "sha256": "86c0cc9cfa3f51818db5f9709a1fdb32a823920fe66cc431d051fa5655d3c8fc"
     },
     {
       "path": "gamedata/excel/main_texta7862e.json",
@@ -21182,8 +21202,8 @@
     },
     {
       "path": "gamedata/excel/medal_tablecc1365.json",
-      "bytes": 1692493,
-      "sha256": "0ad47b326cc8f6f4e752022343493fa7b3e04eb245abca410b114e5358521d2e"
+      "bytes": 1692492,
+      "sha256": "38c704746a36516fce3439ed2557f5705010cd8573af79ce46b2191884d153ef"
     },
     {
       "path": "gamedata/excel/meta_ui_table6a50d1.json",
@@ -21212,13 +21232,13 @@
     },
     {
       "path": "gamedata/excel/replicate_table20cab3.json",
-      "bytes": 147401,
-      "sha256": "eca78331d643741fc9643a17403fb1bbf4fba328d568f7822da3dc998a43698f"
+      "bytes": 151274,
+      "sha256": "bd662af241eee6f10782622096c5807cf9eab30288df8e509a59140aae9d01c2"
     },
     {
       "path": "gamedata/excel/retro_tableb46c3c.json",
-      "bytes": 5408380,
-      "sha256": "fbc2b661e14d80a70bb10b7a601949d2b27f8bcacf2c3b3985ccaed31cd87076"
+      "bytes": 5413375,
+      "sha256": "ad40aec4751d5c6a8cdf548854b0993ffb9e08614272bff9ef6d69f22f4480af"
     },
     {
       "path": "gamedata/excel/roguelike_table.json",
@@ -21227,8 +21247,8 @@
     },
     {
       "path": "gamedata/excel/roguelike_topic_tablebd71d3.json",
-      "bytes": 17827798,
-      "sha256": "7ab044a86894ce11530d1fba56642eeb4b4377d8be0281c0a1cd552a507255d9"
+      "bytes": 17827886,
+      "sha256": "a175dc62a13a21cf084b6588ebf582c97662c56346154148e41ead0549c34931"
     },
     {
       "path": "gamedata/excel/sandbox_perm_tablea8c1d3.json",
@@ -21242,8 +21262,8 @@
     },
     {
       "path": "gamedata/excel/shop_client_tablead7bef.json",
-      "bytes": 1866275,
-      "sha256": "95046dc59a50f50c871fe9ac5dba35829ff4905c95cedb858d7051710951e293"
+      "bytes": 1868744,
+      "sha256": "eb1a524a23110ee076932ed958c6d06f326cf14c12873044a26b143bbd34b81b"
     },
     {
       "path": "gamedata/excel/skill_tableafb859.json",
@@ -21252,8 +21272,8 @@
     },
     {
       "path": "gamedata/excel/skin_tabled7e521.json",
-      "bytes": 3951564,
-      "sha256": "45bda361c38c2df7e880de56b55485eab02003fcef4e5e5ab5c1b4e741ad24f4"
+      "bytes": 3953814,
+      "sha256": "0178818e173d27c8c7cd4249577d5b3820dc3baddbec68ef2aea31463a593feb"
     },
     {
       "path": "gamedata/excel/special_operator_tablef3dfef.json",
@@ -21262,8 +21282,8 @@
     },
     {
       "path": "gamedata/excel/stage_tableb3e241.json",
-      "bytes": 18928758,
-      "sha256": "5b2ff9dc35356c8e2bd3268484cad51e1ca252ced87489209d07291992179e8f"
+      "bytes": 18976075,
+      "sha256": "0075fe1e93e1a1f5140e226185ed202c19fe9c7ad854cc1669a510e5972ee88c"
     },
     {
       "path": "gamedata/excel/story_review_meta_table34f503.json",
@@ -21272,8 +21292,8 @@
     },
     {
       "path": "gamedata/excel/story_review_tablebf56bf.json",
-      "bytes": 1840210,
-      "sha256": "688d4fb55abac7b74de20e183ef2cfad3da2ea99bd24c85c881a2353f4dde585"
+      "bytes": 1840226,
+      "sha256": "00790f1ea1f02b7158e493cb8ffaaa8be098c56f66914a1653a20fb7f5e1b989"
     },
     {
       "path": "gamedata/excel/story_tablee4e4f8.json",
@@ -21307,8 +21327,8 @@
     },
     {
       "path": "gamedata/excel/zone_tablefb5543.json",
-      "bytes": 390057,
-      "sha256": "c6035c1af66e73109cabefab6baf73d1921581fd90a6f889b12b89852cabf2d8"
+      "bytes": 392573,
+      "sha256": "5a77f93169b1ddbb2b89ea905cb32bfdfc8ade0c71b37e7b792ee75c6e801266"
     },
     {
       "path": "gamedata/levels/activities/a001/level_a001_01.json",
@@ -26001,6 +26021,91 @@
       "sha256": "ebff06fbf98b43f412afc1e6c306e1ad6c8852b17ddcd996c17b11605a4cf46a"
     },
     {
+      "path": "gamedata/levels/activities/act47side/level_act47side_01.json",
+      "bytes": 86311,
+      "sha256": "2234a8355674af840b13d266050f6f765f02e8d03b71b7ba049ad3471ce821c9"
+    },
+    {
+      "path": "gamedata/levels/activities/act47side/level_act47side_02.json",
+      "bytes": 58966,
+      "sha256": "57ea745a19a7a5f054a4299fe2f81ffed052aa3491c7c53f0882ee7eb910b803"
+    },
+    {
+      "path": "gamedata/levels/activities/act47side/level_act47side_03.json",
+      "bytes": 43717,
+      "sha256": "0db12c3374ff7a58de61e85bc77332f9d3ce7c00121b4bdf94f888872c3ea1ec"
+    },
+    {
+      "path": "gamedata/levels/activities/act47side/level_act47side_04.json",
+      "bytes": 68097,
+      "sha256": "fe2eddd9d50a8189e74ecdbaeb46642b4c85a0599d2a04c9d4828948ecbda0e3"
+    },
+    {
+      "path": "gamedata/levels/activities/act47side/level_act47side_05.json",
+      "bytes": 64844,
+      "sha256": "731e2b56bcd140e278bf3dbe1cdfd4ec481a3d44487af9e39a410eaa84e37619"
+    },
+    {
+      "path": "gamedata/levels/activities/act47side/level_act47side_06.json",
+      "bytes": 45325,
+      "sha256": "bdb5ab286b09fdd3e588ce9c0d6211cb8d5ae06dfb8128f23ae80f90fc9d53da"
+    },
+    {
+      "path": "gamedata/levels/activities/act47side/level_act47side_07.json",
+      "bytes": 61658,
+      "sha256": "74a822e8d3de08a6f7c67aef36b1a930728f16a79e87bf3a132f74689caa82a7"
+    },
+    {
+      "path": "gamedata/levels/activities/act47side/level_act47side_08.json",
+      "bytes": 112617,
+      "sha256": "c4b498dbb69860fa7402bf8659525f6cc46f5751696d4837e6a0ba6d09beed92"
+    },
+    {
+      "path": "gamedata/levels/activities/act47side/level_act47side_ex01.json",
+      "bytes": 104386,
+      "sha256": "c01c78fbcc34e15c6b416c6439ecda92b181d773ad1a482a8f4f58b84d28d04f"
+    },
+    {
+      "path": "gamedata/levels/activities/act47side/level_act47side_ex02.json",
+      "bytes": 52722,
+      "sha256": "dc0b381f5fd2437b106aebafc95d2d9ca5b133876fd8eb7031d23b27f117bf46"
+    },
+    {
+      "path": "gamedata/levels/activities/act47side/level_act47side_ex03.json",
+      "bytes": 93167,
+      "sha256": "1074be478c3f09ff08738ddd34803f490315d9d5b7b95b5693aaaf8147f27369"
+    },
+    {
+      "path": "gamedata/levels/activities/act47side/level_act47side_ex04.json",
+      "bytes": 106625,
+      "sha256": "8b7bc6e0696bde99966d3722af149dd0fdff2708a1294c9e58aaef63427818ba"
+    },
+    {
+      "path": "gamedata/levels/activities/act47side/level_act47side_ex05.json",
+      "bytes": 113065,
+      "sha256": "01ea591cd0d3988766af258505f115d29790247fd260b437ae43a83748ec93b0"
+    },
+    {
+      "path": "gamedata/levels/activities/act47side/level_act47side_ex06.json",
+      "bytes": 84656,
+      "sha256": "8f544276a2ebf8e93590088e918d67bf5bd340983d3739071edbe803f5b03920"
+    },
+    {
+      "path": "gamedata/levels/activities/act47side/level_act47side_ex07.json",
+      "bytes": 110375,
+      "sha256": "863be946a2c1d83f0977c6a4d10f2b9271d0d161eafa7c4b7d159a40b6c20f4c"
+    },
+    {
+      "path": "gamedata/levels/activities/act47side/level_act47side_ex08.json",
+      "bytes": 129600,
+      "sha256": "6c7c45451e23651d80ce0822e367d861560e5f3265d97d2321cd1394f91b949f"
+    },
+    {
+      "path": "gamedata/levels/activities/act47side/level_act47side_tr01.json",
+      "bytes": 48421,
+      "sha256": "720a28089c73197280c84322b894c42d160cf8598f2bd098cbf5a8657ad0ff32"
+    },
+    {
       "path": "gamedata/levels/activities/act55side/level_act55side_01.json",
       "bytes": 46593,
       "sha256": "9d2d09b11d6edf4127b3e602e52d77aca771dc65b0861f1f75ad5022721fed5e"
@@ -26154,6 +26259,46 @@
       "path": "gamedata/levels/activities/act56side/level_act56side_08.json",
       "bytes": 67771,
       "sha256": "8939dbe04b8986cb0d026fe7aa36414973ec175cc1deb240beb8ef7315ecef24"
+    },
+    {
+      "path": "gamedata/levels/activities/act56side/level_act56side_ex01.json",
+      "bytes": 94335,
+      "sha256": "4a7c8ef561bbf4eb9df3c89e26bed03212b1d37bdceefce8ff017ac134e8e6dc"
+    },
+    {
+      "path": "gamedata/levels/activities/act56side/level_act56side_ex02.json",
+      "bytes": 68274,
+      "sha256": "15cc760baa401b81c17de3e3330ce91b5f8fea26093514f0666cc0b0f0905a72"
+    },
+    {
+      "path": "gamedata/levels/activities/act56side/level_act56side_ex03.json",
+      "bytes": 62553,
+      "sha256": "ae1f0189dbd2341e74b6135cb9d8baf9fe812e1490f86dfa2a7b8492404f6981"
+    },
+    {
+      "path": "gamedata/levels/activities/act56side/level_act56side_ex04.json",
+      "bytes": 86192,
+      "sha256": "80ee2e3580bd38a4b02ede554a98cd49ca04c6360b73a1fece7ca26f40f164df"
+    },
+    {
+      "path": "gamedata/levels/activities/act56side/level_act56side_ex05.json",
+      "bytes": 87520,
+      "sha256": "3681fd04a8802e1553b3ea127977a89fd9a96d3baed719aa13e0d7056c99ca83"
+    },
+    {
+      "path": "gamedata/levels/activities/act56side/level_act56side_ex06.json",
+      "bytes": 43721,
+      "sha256": "e150efbca6587e95e582d048b60349a3a2b90c08439e9797b572b7fbeb26702e"
+    },
+    {
+      "path": "gamedata/levels/activities/act56side/level_act56side_ex07.json",
+      "bytes": 56160,
+      "sha256": "7b7a66207ea509734ef77bd89de3ec3b1a3965a797032ec57fc4a79cb311d59a"
+    },
+    {
+      "path": "gamedata/levels/activities/act56side/level_act56side_ex08.json",
+      "bytes": 93980,
+      "sha256": "9975524a845073203fabb872835427318229482d2f95ee135d092c0736cc54c6"
     },
     {
       "path": "gamedata/levels/activities/act56side/level_act56side_tr01.json",
@@ -56282,8 +56427,8 @@
     },
     {
       "path": "gamedata/story/activities/act56side/level_act56side_07_beg.txt",
-      "bytes": 56356,
-      "sha256": "69fac2f96eb853aa4cc5d53b13be9dbc618ac8e7cbf09ff27d9d2f8c57e45520"
+      "bytes": 56484,
+      "sha256": "12a8a29298a3218994e79eb9c785694f6e3b64576492f97e5dc5a5725dea128e"
     },
     {
       "path": "gamedata/story/activities/act56side/level_act56side_07_end.txt",
@@ -65737,13 +65882,13 @@
     },
     {
       "path": "report-inputs/inputs.json",
-      "bytes": 364320,
-      "sha256": "18e8c8a024574ad30aba83b90aaf7d457ef10131df5303f292be06cb2c70d971"
+      "bytes": 367463,
+      "sha256": "eb064e3884f2ab4e637cedc22d431ebff794131fdf4e619d622c3382b3a93ba3"
     },
     {
       "path": "report-inputs/skill_mechanics.json",
       "bytes": 331473,
-      "sha256": "7773947344c423a822612789b5f71ac4ac596c34506b46398e95355a504070dd"
+      "sha256": "801b2dd0e14421d479a8ce7ac116c0b09c9c408a0fc03a8efda7c456d89db4de"
     },
     {
       "path": "schemas/activity_table.fbs",
@@ -66083,7 +66228,7 @@
     {
       "path": "version.json",
       "bytes": 381,
-      "sha256": "3e0d7c3101cd6de6e5c40876f2f8ee6c28f4a5a17aef67be61692823bbc3dea9"
+      "sha256": "abcfe01c7b6f67f9721626556e91b2800751c473f77a0e5c8c422fd4be595247"
     }
   ]
 }
