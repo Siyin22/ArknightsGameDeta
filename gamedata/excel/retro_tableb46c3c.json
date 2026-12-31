@@ -178310,33 +178310,15 @@
             "dropType": 2
           },
           {
-            "occPercent": 4,
+            "occPercent": 3,
             "type": 3,
             "id": "30011",
             "dropType": 4
           },
           {
-            "occPercent": 4,
-            "type": 3,
-            "id": "30021",
-            "dropType": 4
-          },
-          {
-            "occPercent": 4,
+            "occPercent": 3,
             "type": 3,
             "id": "30031",
-            "dropType": 4
-          },
-          {
-            "occPercent": 4,
-            "type": 3,
-            "id": "30041",
-            "dropType": 4
-          },
-          {
-            "occPercent": 4,
-            "type": 3,
-            "id": "30051",
             "dropType": 4
           },
           {
@@ -178349,6 +178331,24 @@
             "occPercent": 4,
             "type": 3,
             "id": "3003",
+            "dropType": 4
+          },
+          {
+            "occPercent": 4,
+            "type": 3,
+            "id": "30012",
+            "dropType": 4
+          },
+          {
+            "occPercent": 4,
+            "type": 3,
+            "id": "30032",
+            "dropType": 4
+          },
+          {
+            "occPercent": 4,
+            "type": 3,
+            "id": "30062",
             "dropType": 4
           },
           {
